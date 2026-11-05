@@ -196,7 +196,7 @@ def decide_application(
                     actor_user_id=current_user.id,
                     action='LOAN CREATED',
                     resource_type='LOAN',
-                    resource_id=application.id,
+                    resource_id=loan.id,
                     details={
                         'application_id': application.id,
                         'borrower_id': application.borrower_id

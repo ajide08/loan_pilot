@@ -56,7 +56,7 @@ async def unexpected_error_handler(
         }
     )
 
-app.include_router(auth_router, prefix='/auth', tags=['auth'])
+app.include_router(auth_router)
 app.include_router(users_router)
 app.include_router(admin_router)
 app.include_router(loan_application_router)
